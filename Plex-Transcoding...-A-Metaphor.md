@@ -1,5 +1,3 @@
-Here's the first one I came up with off the top of my head:
-
 # Your Plex server is like a restaurant 
 
 A. `Kitchen = Plex server`: It needs to take high quality ingredients (the original video) and prepare them in large aluminum trays that still looks fancy. This is complicated and labor intensive
